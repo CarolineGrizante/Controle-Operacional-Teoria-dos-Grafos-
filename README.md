@@ -1,59 +1,52 @@
-# Controle Operacional Web
+<h1 align="center"> Operational Control Web </h1>
 
-## Descrição
+<p align="center">
+  An academic web application developed to simulate <strong>logistics operations planning</strong> using graph theory. It allows users to select origin, destination, driver, vehicle, cargo, and road conditions to compute optimal transport routes with <strong>Dijkstra's Algorithm</strong> while enforcing safety and compliance validations.
+</p>
 
-O **Controle Operacional Web** é uma aplicação acadêmica desenvolvida para simular o planejamento de operações logísticas.
+<p align="center">
+  <a href="README.pt-BR.md">🇧🇷 Read in Portuguese</a>
+</p>
 
-O sistema permite selecionar origem, destino, motorista, veículo, cargas e condições das vias para calcular uma rota de transporte. Antes de autorizar a viagem, a aplicação também realiza validações de segurança e conformidade.
-
-O projeto utiliza o algoritmo de Dijkstra para encontrar a melhor rota de acordo com o objetivo selecionado:
-
-- Menor tempo
-- Menor custo
-
-> Este projeto foi desenvolvido para fins acadêmicos. Os dados utilizados são de demonstração e o trânsito apresentado é simulado.
+> ⚠️ **Note:** This project was developed for academic and demonstration purposes. All data used (drivers, vehicles, cargo, tolls, and traffic conditions) is **simulated** and does not represent real-world logistics operations.
 
 ---
 
-## Funcionalidades
+## Features
 
-- Mapa interativo
-- Seleção de origem e destino
-- Seleção de motoristas e veículos
-- Cálculo de rotas
-- Escolha entre menor tempo e menor custo
-- Seleção de encomendas
-- Cadastro de paradas obrigatórias
-- Cálculo do peso e volume da carga
-- Validação da CNH do motorista
-- Validação da categoria da CNH
-- Validação do RNTRC do veículo
-- Validação da licença MOPP
-- Verificação de sobrecarga
-- Verificação de cubagem excedida
-- Simulação de chuva, tempestade, acidente e interdição
-- Cálculo de pedágios
-- Relatório operacional
-- Sistema de auditoria
-- Cenário de bloqueio por irregularidade
-- Layout responsivo para computador e tablet
+- Interactive map and graph visualization
+- Origin and destination selection
+- Driver and vehicle selection
+- Route calculation using **Dijkstra's Algorithm**:
+  - Shortest time
+  - Lowest cost
+- Package/cargo selection and mandatory stop registration
+- Automatic calculation of cargo weight and volume
+- Driver's license (CNH) validity and category verification
+- Vehicle RNTRC and hazardous materials license (MOPP) validation
+- Overload and excess cubage checks
+- Simulation of road conditions (rain, storm, accident, and road closure)
+- Toll cost calculation
+- Operational report and auditing system
+- Blocking scenario for compliance irregularities
+- Responsive layout for desktop and tablet
 
 ---
 
-## Tecnologias utilizadas
+## Technologies Used
 
-- **HTML5:** Estrutura da aplicação, formulários, botões, listas, mapa e janelas de diálogo.
-- **CSS3:** Estilização da interface, cores, espaçamentos, painéis, botões e layout responsivo.
-- **JavaScript (ES6+):** Lógica da aplicação, validação de motoristas e veículos, cálculo das rotas, manipulação do DOM, relatórios e auditoria.
-- **Leaflet:** Biblioteca JavaScript utilizada para criar o mapa interativo, marcadores, linhas, camadas, pedágios e rota calculada.
-- **OpenStreetMap:** Fonte dos mapas utilizados como base para a visualização geográfica.
-- **Algoritmo de Dijkstra:** Utilizado para encontrar a melhor rota entre as cidades, considerando menor tempo ou menor custo.
-- **XAMPP ou Live Server:** Utilizado para executar o projeto localmente durante os testes.
-- **GitHub:** Utilizado para armazenar e disponibilizar o código-fonte do projeto.
+- **HTML5:** Application structure, forms, buttons, lists, map container, and dialogs.
+- **CSS3:** Interface styling, colors, spacing, panels, buttons, and responsive layout.
+- **JavaScript (ES6+):** Core logic, driver/vehicle validation, route calculation, DOM manipulation, reporting, and auditing.
+- **Leaflet:** JavaScript library used to render the interactive map, markers, edges, layers, tolls, and calculated route.
+- **OpenStreetMap:** Base geographic map layer source.
+- **Dijkstra's Algorithm:** Computes the optimal route between cities based on shortest time or lowest cost.
+- **XAMPP or Live Server:** Used to run the project locally during testing.
+- **GitHub:** Source code hosting and version control.
 
 ---
 
-## Estrutura do projeto
+## 📁 Project Structure
 
 ```text
 ControleOperacionalWeb/
@@ -63,123 +56,115 @@ ControleOperacionalWeb/
 ├── app.js
 ├── config.example.js
 ├── README.md
+├── README.pt-BR.md
 ├── MANUAL.md
-└── imagens/  
+└── imagens/
 ```
 
 ---
 
-## Imagens da aplicação
+## Screenshots
 
-### Tela principal
+### Main Screen
+![Main screen](./imagens/TelaInicial.png)
 
-![Tela principal](./imagens/TelaInicial.png)
+### Test with Route and Cargo
+![Perfect test](./imagens/TestePerfeito.png)
 
-### Teste com rota e carga
+### Blocking Scenario
+![Blocked test](./imagens/TesteBloqueado.png)
 
-![Teste perfeito](./imagens/TestePerfeito.png)
+### Map Without Layers
+![Map without cargo layers](./imagens/SemCamadasMapa.png)
 
-### Cenário de bloqueio
-
-![Teste bloqueado](./imagens/TesteBloqueado.png)
-
-### Mapa sem camadas
-
-![Mapa sem cargas](./imagens/SemCamadasMapa.png)
-
-### Relatório operacional
-
-![Relatório do sistema](./imagens/RelatorioSistema.png)
+### Operational Report
+![System report](./imagens/RelatorioSistema.png)
 
 ---
 
-## Como Executar Localmente
+## How to Run Locally
 
-### 1. Clone o repositório ou baixe os arquivos
-
+### 1. Clone the repository or download the files
 ```bash
-git clone https://github.com/CarolineGrizante/Controle-Operacional-Teoria-dos-Grafos-.git
+git clone [https://github.com/CarolineGrizante/Controle-Operacional-Teoria-dos-Grafos-.git](https://github.com/CarolineGrizante/Controle-Operacional-Teoria-dos-Grafos-.git)
 ```
 
-### 2. Acesse a pasta do projeto
-
+### 2. Navigate to the project folder
 ```bash
 cd Controle-Operacional-Teoria-dos-Grafos-
 ```
 
-### 3. Execute a aplicação
-
-A aplicação pode ser executada utilizando:
-
+### 3. Run the application
+You can run the application using:
 - **XAMPP**
-- **Live Server**, através do Visual Studio Code
+- **Live Server** extension in Visual Studio Code
 
-Caso utilize o **Live Server**, abra o arquivo `index.html` e selecione a opção **Open with Live Server**.
-
----
-
-## Funcionamento do grafo
-
-O mapa principal da aplicação representa a rede logística como um grafo:
-- Cada cidade ou centro de distribuição é um nó
-- Cada rodovia é uma aresta
-- A distância, a velocidade, o pedágio e a condição da via são atributos da aresta
-- Uma cidade pode ser acessada por mais de uma rodovia
-- O algoritmo de Dijkstra compara os caminhos disponíveis
-- A rota final é destacada visualmente no grafo
+If using **Live Server**, open `index.html` and select **Open with Live Server**.
 
 ---
 
-## Carga e encomendas
+## How the Graph Works
 
-As encomendas são filtradas conforme a origem e o destino selecionados para a viagem.
-Quando a opção de carga perigosa está desmarcada, são consideradas as encomendas normais. Quando a opção é ativada, as cargas perigosas também podem ser incluídas, desde que o motorista possua a licença MOPP.
-O sistema calcula automaticamente:
+The main map represents the logistics network as a graph:
+- Each city or distribution center is a **node**
+- Each highway is an **edge**
+- Distance, speed, toll cost, and road condition are **edge attributes**
+- A city can be accessed via multiple highways
+- Dijkstra's algorithm compares all available paths
+- The final route is visually highlighted on the graph
 
-- Peso total da carga
-- Volume total da carga
-- Percentual de utilização do veículo
-- Excesso de peso
-- Excesso de cubagem
-- Necessidade de MOPP
+---
 
---- 
+## Cargo and Shipments
 
-## Trânsito e condições das vias
+Shipments are filtered based on the selected origin and destination.
+When the hazardous cargo option is unchecked, only standard shipments are considered. When enabled, hazardous cargo can also be included, provided the driver holds a valid **MOPP** license.
 
-O projeto possui condições simuladas para demonstrar o impacto das vias no cálculo da rota:
+The system automatically calculates:
+- Total cargo weight
+- Total cargo volume
+- Vehicle capacity utilization percentage
+- Weight overload
+- Excess cubage
+- MOPP requirement
 
+---
+
+## Traffic and Road Conditions
+
+The project includes simulated road conditions to demonstrate their impact on route calculation:
 - Normal
-- Chuva
-- Tempestade
-- Acidente
-- Interdição
+- Rain
+- Storm
+- Accident
+- Road Closure (*Interdição*)
 
-As condições alteram o tempo estimado ou podem impedir a utilização de determinadas ligações.
-O trânsito apresentado é simulado. A aplicação não consulta, por padrão, dados de trânsito em tempo real.
+These conditions alter estimated travel time or block specific connections. Traffic is simulated; by default, the application does not query real-time traffic APIs.
 
---- 
+---
 
-## Mapa real opcional
+## Optional Real Map Layer
 
-O modo principal utiliza um grafo operacional estilizado semelhante ao protótipo WPF. Esse grafo não depende de um mapa externo para funcionar.
-A aplicação possui uma opção de camada geográfica real. Quando ativada, ela tenta adicionar um mapa de referência por baixo do grafo. Essa camada é opcional e não substitui:
+The primary mode uses a stylized operational graph similar to the WPF prototype, which does not depend on an external map service to function.
 
-- Os nós
-- As arestas
-- Os nomes das rodovias
-- Os pedágios
-- A rota calculada
-- As regras logísticas
+An optional real geographic layer can be toggled to display a reference map beneath the graph. It does not replace:
+- Nodes
+- Edges
+- Highway names
+- Tolls
+- The calculated route
+- Logistics validation rules
 
-Caso o provedor externo não esteja disponível, o grafo operacional continua funcionando.
+If the external map provider is unavailable, the operational graph continues to work seamlessly.
 
---- 
+---
 
-## Observações
+## Notes
 
-O sistema foi desenvolvido para fins acadêmicos e de demonstração.
+This system was developed for academic and demonstration purposes. All data regarding drivers, vehicles, cargo, road conditions, tolls, and traffic is **simulated**. Map visualization relies on **OpenStreetMap** data and **Leaflet**.
 
-As informações de motoristas, veículos, cargas, condições das vias, pedágios e trânsito são **dados simulados** e não representam informações reais de operações logísticas.
+---
 
-O mapa utiliza dados do **OpenStreetMap** e a biblioteca **Leaflet** para a visualização e interação com as rotas.
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
